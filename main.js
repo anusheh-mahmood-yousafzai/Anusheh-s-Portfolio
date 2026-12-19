@@ -21,51 +21,72 @@ const local = (t, c, tag, size, files, cover, link) => ({ t, c, tag, size, link,
 const VIE = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15, 16, 18, 19, 21, 22].map((n) => `assets/vie/p${String(n).padStart(2, "0")}.jpg`);
 
 /* ---------- the work ---------- */
+// covers that differ from a project's first page
+const COVER = { "Mushaira": BE("max_1200_webp", "014d4e173919553.6498ed79298b3.jpg") };
 const WORK = [
   be("Mushaira & Sukhan, NCA Literary Society", "design", "Event identity", "wide",
     "https://www.behance.net/gallery/173919553/Mushaira-Event-and-Literary-Society",
-    [["max_1200_webp", "014d4e173919553.6498ed79298b3.jpg"], ["max_1200_webp", "f5c6c9173919553.6498ed792cf69.png"], ["max_1200_webp", "ad22c7173919553.6498ed7928d74.png"], ["max_1200_webp", "384a87173919553.6498ed792dbae.png"], ["max_1200_webp", "957691173919553.6498ed792a71a.png"], ["max_1200_webp", "d5475c173919553.6498ed792f661.png"], ["max_1200_webp", "057a49173919553.6498ed792c07e.png"], ["max_1200_webp", "52cdcf173919553.6498ed792e9e9.png"], ["max_1200_webp", "2f0df0173919553.6498ed792b381.png"], ["max_1200_webp", "51fa42173919553.6498ed79280a8.jpg"], ["max_1200_webp", "7c6ac2173919553.6498ed79cca3a.jpg"], ["max_1200_webp", "101ed9173919553.6498ed79cda6d.jpg"], ["1400_webp", "fe6991173919553.665c59847a6d7.jpg"], ["max_1200_webp", "44363f173919553.665c5982ba36d.jpg"], ["max_1200_webp", "423121173919553.665c5982b9ab7.jpg"], ["max_1200_webp", "35f64f173919553.665c59839413f.jpg"], ["max_1200_webp", "cc0f41173919553.665c59840c268.jpg"]]),
+    [["1400_webp", "51fa42173919553.6498ed79280a8.jpg"], ["1400_webp", "f5c6c9173919553.6498ed792cf69.png"], ["1400_webp", "ad22c7173919553.6498ed7928d74.png"], ["1400_webp", "384a87173919553.6498ed792dbae.png"], ["1400_webp", "957691173919553.6498ed792a71a.png"], ["1400_webp", "d5475c173919553.6498ed792f661.png"], ["1400_webp", "057a49173919553.6498ed792c07e.png"], ["1400_webp", "52cdcf173919553.6498ed792e9e9.png"], ["max_1200_webp", "014d4e173919553.6498ed79298b3.jpg"], ["1400_webp", "2f0df0173919553.6498ed792b381.png"], ["1400_webp", "7c6ac2173919553.6498ed79cca3a.jpg"], ["1400_webp", "101ed9173919553.6498ed79cda6d.jpg"], ["1400_webp", "44363f173919553.665c5982ba36d.jpg"], ["1400_webp", "423121173919553.665c5982b9ab7.jpg"], ["1400_webp", "35f64f173919553.665c59839413f.jpg"], ["1400_webp", "cc0f41173919553.665c59840c268.jpg"], ["1400_webp", "fe6991173919553.665c59847a6d7.jpg"]]),
   be("Beyond Where It Blooms", "photo", "Photoshoot", "wide",
     "https://www.behance.net/gallery/200060229/Beyond-Where-It-Blooms",
-    [["1400_webp", "0540c3200060229.665c5c13eb140.jpg"], ["1400_webp", "ae1cc2200060229.665c5c13ea6ad.jpg"], ["max_1200_webp", "7a3e70200060229.6665db770622d.png"]]),
+    [["max_1200_webp", "7a3e70200060229.6665db770622d.png"], ["1400_webp", "0540c3200060229.665c5c13eb140.jpg"], ["1400_webp", "ae1cc2200060229.665c5c13ea6ad.jpg"]]),
   local("VIE: A Life in Motion", "design", "Brand identity", "wide", VIE, "assets/vie/p07.jpg"),
   local("Dastak: NCA LitFest 2024", "design", "Festival campaign", null, ["assets/dastak/map.jpg", "assets/dastak/prologue.jpg", "assets/dastak/card.jpg"], "assets/dastak/map.jpg"),
   be("Urdu Poetry by Fahmida Riaz", "type", "Typography", "wide",
     "https://www.behance.net/gallery/204628711/Urdu-Poetry-By-Fehmida-Riaz",
-    [["max_1200_webp", "fca508204628711.66abf4491fd7f.jpg"], ["max_1200_webp", "4910be204628711.66abf44920a3b.jpg"], ["max_1200_webp", "6d184e204628711.66abf44920554.jpg"]]),
+    [["1400_webp", "fca508204628711.66abf4491fd7f.jpg"], ["1400_webp", "4910be204628711.66abf44920a3b.jpg"], ["1400_webp", "6d184e204628711.66abf44920554.jpg"]]),
   wix("04b090_5ddab92d9776459799d850a32051dd4c~mv2.jpg", "Literary Society Posters", "design", "Poster series"),
-  { ...wix("04b090_c77f67422e734d11a30776870fd84cfd~mv2.png", "Sehat Kahani Poster Campaign", "design", "Campaign", "tall"), bg: "#ffffff" },
+  { ...be("Sehat Kahani Poster Campaign", "design", "Campaign", "tall",
+    "https://www.behance.net/gallery/200063005/Sehat-Kahani",
+    [["1400_webp", "6a3bcc200063005.665c697f64278.jpg"], ["1400_webp", "ec3d7b200063005.665c697f62b42.jpg"], ["1400_webp", "5f7f03200063005.665c697f64f58.jpg"], ["1400_webp", "532117200063005.665c697f63876.jpg"], ["1400_webp", "370bc2200063005.665c697f64a15.jpg"], ["1400_webp", "9609a5200063005.665c697f63da3.jpg"], ["1400_webp", "580aef200063005.665c697f63092.jpg"], ["1400_webp", "0704a0200063005.665c698051b99.png"], ["1400_webp", "61e1e7200063005.665c6980d16b3.png"], ["1400_webp", "4facd9200063005.665c6980d1f5f.png"]]),
+    bg: "#ffffff", cover: full("04b090_c77f67422e734d11a30776870fd84cfd~mv2.png") },
+  local("Pixel Art: ChaiTones", "design", "NFT series", null, [1, 2, 3, 4, 5].map((n) => `assets/chaitones/${n}.jpg`), null,
+    "https://www.behance.net/gallery/200062351/Pixel-Art-ChaiTones"),
   be("Relics of the Past", "photo", "Photo series", "tall",
     "https://www.behance.net/gallery/200060679/Relics-Of-The-Past",
-    [["max_1200_webp", "94d9a5200060679.665c5e30689ec.jpg"], ["1400_webp", "c35b8e200060679.665c5e2f389e6.jpg"], ["1400_webp", "332a66200060679.665c5e3069229.jpg"], ["1400_webp", "3a90ff200060679.665c5e2fad560.jpg"]]),
-  wix("04b090_c23ff8c9f8c14da19092f931d6b88c4d~mv2.jpg", "Figments of Reality", "design", "Visual essay"),
+    [["1400_webp", "94d9a5200060679.665c5e30689ec.jpg"], ["1400_webp", "c35b8e200060679.665c5e2f389e6.jpg"], ["1400_webp", "332a66200060679.665c5e3069229.jpg"], ["1400_webp", "3a90ff200060679.665c5e2fad560.jpg"]]),
+  { ...wix("04b090_c23ff8c9f8c14da19092f931d6b88c4d~mv2.jpg", "Figments of Reality", "design", "Book design"),
+    link: "https://www.behance.net/gallery/173707671/Figments-of-Reality-(Book-Design)",
+    cover: full("04b090_c23ff8c9f8c14da19092f931d6b88c4d~mv2.jpg"),
+    imgs: [BE("1400", "944a68173707671.6494811a4ef31.jpg"), full("04b090_c23ff8c9f8c14da19092f931d6b88c4d~mv2.jpg")] },
+  { ...be("Typeface: Spaces", "type", "Typeface", null,
+    "https://www.behance.net/gallery/200608065/Typeface-Spaces", [["fs", "a8acd1200608065.6665a295509ae.jpg"]]),
+    bg: "#ffffff", cover: BE("disp", "a8acd1200608065.6665a295509ae.jpg") },
   wix("04b090_e461b100d2f3440c82804590702dbd62~mv2.jpg", "Anti-Corruption Poster for NAB", "design", "Poster"),
   be("Wilde Ghalib: Urdu & English Poetry Mural", "type", "Mural", "wide",
     "https://www.behance.net/gallery/200603571/Urdu-and-English-Poetry-Mural-Wilde-Ghalib",
-    [["max_1200_webp", "6f622b200603571.6665d7ced9f43.jpg"], ["max_1200_webp", "ef3faa200603571.6665d7ced9044.jpg"], ["max_1200_webp", "d8597f200603571.6665d7ced9810.jpg"], ["disp", "c36f18200603571.6665d7ce38679.png"], ["disp", "7ac238200603571.6665d7ce38ab5.png"]]),
+    [["disp_webp", "7ac238200603571.6665d7ce38ab5.png"], ["disp_webp", "c36f18200603571.6665d7ce38679.png"], ["1400_webp", "6f622b200603571.6665d7ced9f43.jpg"], ["1400_webp", "ef3faa200603571.6665d7ced9044.jpg"], ["1400_webp", "d8597f200603571.6665d7ced9810.jpg"]]),
   wix("04b090_f272144ec5274ffeb58b4d9b1d0c4ee8~mv2.jpg", "Self Portrait", "photo", "Photography"),
-  wix("04b090_93100d1e469f48968f645275d437169f~mv2.jpg", "Festival Design", "design", "Identity", "tall"),
+  local("Festival Design: Qissa Khwani", "design", "Identity", "tall", [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `assets/qissa/${n}.jpg`), null,
+    "https://www.behance.net/gallery/173698665/Storytelling-Festival-(Qissa-Khwani-Festival)"),
   be("Between the Blacks and Whites", "photo", "Photo series", "tall",
     "https://www.behance.net/gallery/200058837/Between-The-Blacks-And-Whites",
-    [["1400_webp", "b31dc2200058837.665c551557baa.jpg"], ["1400_webp", "155788200058837.665c5513d6496.jpeg"], ["1400_webp", "a02242200058837.665c5513d69f0.jpeg"], ["1400_webp", "1a6131200058837.665c5513d6eac.jpeg"], ["1400_webp", "a98fa9200058837.665c5513d7b39.jpeg"], ["disp", "51cf9c200058837.665c5513d7491.jpeg"], ["1400_webp", "a926b8200058837.665c55155732e.jpeg"], ["1400_webp", "60d3c9200058837.665c551558375.jpeg"], ["1400_webp", "046cf5200058837.665c5515588e1.jpeg"]]),
-  wix("04b090_1ad20cfa531b43869e7ecbd5a90c93c8~mv2.jpg", "Charles Simic: The Evening, Reimagined", "type", "Visual poetry", "wide"),
+    [["1400_webp", "a02242200058837.665c5513d69f0.jpeg"], ["1400_webp", "1a6131200058837.665c5513d6eac.jpeg"], ["1400_webp", "155788200058837.665c5513d6496.jpeg"], ["1400_webp", "a98fa9200058837.665c5513d7b39.jpeg"], ["max_1200_webp", "51cf9c200058837.665c5513d7491.jpeg"], ["1400_webp", "b31dc2200058837.665c551557baa.jpg"], ["1400_webp", "a926b8200058837.665c55155732e.jpeg"], ["1400_webp", "60d3c9200058837.665c551558375.jpeg"], ["1400_webp", "046cf5200058837.665c5515588e1.jpeg"]]),
+  wix("04b090_1ad20cfa531b43869e7ecbd5a90c93c8~mv2.jpg", "Charles Simic: The Evening, Reimagined", "type", "Book design", "wide"),
   wix("04b090_27e4728f1c2f432f875bee4f7c24c2c6~mv2.jpg", "The Light That Lingers", "photo", "Photography"),
   wix("04b090_099aa1ac52ae4cbbb9717b6933006494~mv2.png", "Album Art", "design", "Cover art"),
-  wix("04b090_f6cb61649b264029812662e7f1ace68f~mv2.jpg", "Calligraphy Exhibition", "type", "Calligraphy", "tall"),
   wix("04b090_1c2cc0d06a5044158fa2c56569797eb7~mv2.jpg", "Blown Out Too Soon", "type", "Visual poetry"),
   wix("04b090_b4e95443782143359786d5199fdfec5c~mv2.jpg", "Product Photography", "photo", "Studio"),
-  wix("04b090_3f84864dd6c84f2daac05d624df62a04~mv2.jpg", "NFT Series", "design", "Digital art"),
   wix("04b090_648740da09c341c7ba22b9a6316f25ab~mv2.jpg", "Relighting of a Painting", "photo", "Photography"),
   wix("04b090_dbe93d0d08554c1293c23bba4df54116~mv2.jpg", "The Shy Shadow", "photo", "Photography"),
 ];
+const AR = {
+  "Beyond Where": 1027 / 635, "Urdu Poetry": 1400 / 1041, "Relics": 2 / 3, "Wilde": 525 / 292, "Between": 1400 / 2488,
+  "Sehat": 1131 / 1600, "Typeface": 3 / 4, "Pixel": 1, "Charles": 1600 / 1113, "Blown": 1066 / 1600, "Figments": 1, "Product": 646 / 869,
+  "The Light": 1317 / 878, "Festival": 1131 / 1600, "Relighting": 1600 / 1067, "Anti-Corruption": 3 / 4,
+  "The Shy": 1204 / 1600, "Self": 1600 / 1120, "Literary": 1573 / 1600, "Album": 2,
+};
+const ratio = (w) => +(AR[Object.keys(AR).find((k) => w.t.startsWith(k))] || 1).toFixed(4);
+// the whole picture, uncropped, at a size that suits a small box
+const whole = (w) => (w.cover || w.imgs[0]).replace("/v1/fit/w_1600,h_1600,q_90/", "/v1/fit/w_800,h_800,q_88/");
 const TAGHUE = { design: "t-saffron", photo: "t-lilac", type: "t-rose" };
 const images = WORK;
 
 /* ---------- the board (hero) ---------- */
 const W = (k) => images.find((w) => w.t.startsWith(k));
 const imgTile = (w, ix) =>
-  `<button class="tile img" data-ix="${images.indexOf(w)}"${w.bg ? ` style="background:${w.bg}"` : ""} aria-label="Open ${w.t}">
-     <img src="${w.thumb(520, 400)}" alt="${w.t}" loading="${ix < 3 ? "eager" : "lazy"}">
+  `<button class="tile img" data-ix="${images.indexOf(w)}" style="--ar:${ratio(w)}${w.bg ? `;background:${w.bg}` : ""}" aria-label="Open ${w.t}">
+     <img src="${whole(w)}" alt="${w.t}" loading="${ix < 3 ? "eager" : "lazy"}">
      <span class="cap"><span class="tag ${TAGHUE[w.c]}">${w.tag}</span><b>${w.t}</b></span>
    </button>`;
 const wordTile = (word, hue, sub) =>
@@ -78,7 +99,6 @@ const ROWS = [
     `<a href="#work" class="tile badge c-brick"><span class="stamp"><img src="${W("Self").thumb(300, 300)}" alt=""></span><span class="cap"><b>Self Portrait</b></span></a>`,
     imgTile(W("Relics"), 1),
     `<a href="#thesis" class="tile urdu c-saffron"><span class="sub">Thesis · 2025</span><span class="nastaliq" lang="ur" dir="rtl">شہر و شاعری</span></a>`,
-    imgTile(W("Calligraphy"), 2),
     imgTile(W("Urdu Poetry")),
   ],
   [
@@ -145,12 +165,19 @@ if (!reduce) requestAnimationFrame(tick);
 /* ---------- work: featured projects + archive folders ---------- */
 // The Behance projects lead; everything else lives in folders by kind.
 const FEATURED = ["Urdu Poetry", "Wilde Ghalib", "Dastak", "Mushaira", "Relics", "Between", "VIE"];
+for (const w of WORK) for (const k in COVER) if (w.t.startsWith(k)) w.thumb = () => COVER[k];
 const featured = FEATURED.map((k) => images.findIndex((w) => w.t.startsWith(k)));
+// Pictures shown on each card, uncropped: [image number, width / height]. Phones show only the first.
+const FEAT_SET = {
+  "Urdu Poetry": [[0, 1.345]], "Wilde Ghalib": [[0, 1.798]], "Dastak": [[0, 1]],
+  "Mushaira": [[8, 0.667], [1, 1]], "Relics": [[0, 0.667], [1, 0.667]], "Between": [[4, 0.875], [1, 0.563]], "VIE": [[6, 1.776]],
+};
 const FEAT_HUE = ["c-saffron", "c-rose", "c-brick", "c-green", "c-lilac", "c-rose", "c-indigo"];
 document.getElementById("featured").innerHTML = featured.map((ix, k) => {
-  const w = images[ix];
-  return `<button class="feat reveal ${k % 3 === 0 ? "big" : ""} ${k === 3 ? "rev" : ""}" data-ix="${ix}" aria-label="Open ${w.t}">
-      <span class="feat-img"><img src="${w.thumb(1200, 900)}" alt="${w.t}" loading="lazy"></span>
+  const w = images[ix], set = FEAT_SET[FEATURED[k]];
+  const sum = set.reduce((n, [, r]) => n + r, 0);
+  return `<button class="feat reveal ${k % 3 === 0 ? "big" : ""} ${k === 3 ? "rev" : ""}" data-ix="${ix}" style="--fr:${sum.toFixed(3)};--first:${set[0][1]}" aria-label="Open ${w.t}">
+      <span class="feat-img"><span class="feat-set">${set.map(([n, r], x) => `<span style="flex-grow:${r * 10}"><img src="${w.imgs[n]}" alt="${x ? "" : w.t}" loading="lazy"></span>`).join("")}</span></span>
       <span class="feat-info ${FEAT_HUE[k]}">
         <span class="feat-num">${String(k + 1).padStart(2, "0")} / ${String(FEATURED.length).padStart(2, "0")}</span>
         <span class="feat-title">${w.t}</span>
@@ -162,12 +189,12 @@ document.getElementById("featured").innerHTML = featured.map((ix, k) => {
 const FOLDERS = [
   { c: "design", name: "Design", hue: "c-saffron", note: "Posters, campaigns, identity" },
   { c: "photo", name: "Photography", hue: "c-lilac", note: "Portraits, light, still life" },
-  { c: "type", name: "Lettering", hue: "c-rose", note: "Calligraphy & visual poetry" },
+  { c: "type", name: "Lettering", hue: "c-rose", note: "Typefaces, books & visual poetry" },
 ];
 const inFolder = (c) => images.map((w, i) => i).filter((i) => images[i].c === c && !featured.includes(i) && !images[i].hidden);
 document.getElementById("folders").innerHTML = FOLDERS.map((f) => {
   const items = inFolder(f.c);
-  const peek = items.slice(0, 3).map((i, k) => `<img class="peek p${k}" src="${images[i].thumb(300, 380)}" alt="" loading="lazy">`).join("");
+  const peek = items.slice(0, 3).map((i, k) => `<img class="peek p${k}" src="${whole(images[i])}"${images[i].bg ? ` style="background:${images[i].bg}"` : ""} alt="" loading="lazy">`).join("");
   return `<button class="folder ${f.hue} reveal" data-folder="${f.c}" aria-expanded="false">
       <span class="folder-tab"></span>
       <span class="folder-peeks">${peek}</span>
@@ -188,9 +215,8 @@ function showFolder(c) {
   document.getElementById("drawer-title").textContent = f.name;
   grid.innerHTML = inFolder(c).map((i, n) => {
     const w = images[i];
-    const wide = w.size === "wide";
-    return `<button class="card ${w.size || ""}" data-ix="${i}" aria-label="Open ${w.t}"${w.bg ? ` style="background:${w.bg}"` : ""}>
-        <img src="${w.thumb(wide ? 900 : 600, wide ? 560 : 750)}" alt="${w.t}" loading="lazy">
+    return `<button class="card" data-ix="${i}" style="--ar:${ratio(w)}${w.bg ? `;background:${w.bg}` : ""}" aria-label="Open ${w.t}">
+        <img src="${whole(w)}" alt="${w.t}" loading="lazy">
         <span class="num">${String(n + 1).padStart(2, "0")}</span>
         <span class="cap"><span class="tag ${TAGHUE[w.c]}">${w.tag}</span><b>${w.t}</b></span>
       </button>`;
@@ -198,8 +224,8 @@ function showFolder(c) {
   drawer.hidden = false;
   drawer.className = "drawer " + f.hue.replace("c-", "d-");
   grid.querySelectorAll(".card").forEach((card, i) => {
-    card.animate([{ opacity: 0, transform: "translateY(18px)" }, { opacity: 1, transform: "none" }], {
-      duration: 500, delay: i * 40, easing: "cubic-bezier(.2,.8,.2,1)", fill: "backwards",
+    card.animate([{ opacity: 0 }, { opacity: 1 }], {
+      duration: 400, delay: i * 35, easing: "ease-out", fill: "backwards",
     });
   });
   drawer.scrollIntoView({ behavior: "smooth", block: "nearest" });
@@ -220,6 +246,9 @@ document.getElementById("drawer-close").addEventListener("click", closeFolder);
 const lb = document.getElementById("lightbox");
 const lbImg = document.getElementById("lb-img");
 const lbFig = lb.querySelector("figure");
+const lbStage = lb.querySelector(".lb-stage");
+const lbStrip = document.getElementById("lb-strip");
+lbStrip.addEventListener("click", (e) => { const b = e.target.closest("[data-k]"); if (b) { e.stopPropagation(); show(cur, +b.dataset.k); } });
 let cur = 0, sub = 0, token = 0;
 const loaded = new Set();
 function preload(src) {
@@ -228,27 +257,28 @@ function preload(src) {
   im.onload = () => loaded.add(src);
   im.src = src;
 }
-function show(i, j) {
+let shown = null; // the project on screen
+// small strip pictures; falls back to the full file if Behance has no small one
+const mini = (u) => u.replace("/v1/fit/w_1600,h_1600,q_90/", "/v1/fit/w_200,h_200,q_80/").replace(/project_modules\/[a-z0-9_]+\//, "project_modules/disp/");
+async function show(i, j) {
   cur = (i + images.length) % images.length;
   const w = images[cur];
   sub = j < 0 ? w.imgs.length - 1 : j;
   const src = w.imgs[sub];
   const mine = ++token;
+  const same = shown === w && lb.open;
+  shown = w;
 
-  // Hide the old picture straight away so it never lingers.
-  lbFig.classList.add("loading");
-  lbImg.removeAttribute("src");
-  lbImg.alt = w.t;
-  const im = new Image();
-  im.onload = () => {
-    if (mine !== token) return; // a newer click won
-    loaded.add(src);
-    lbImg.src = src;
-    lbImg.style.background = w.bg || "";
-    lbFig.classList.remove("loading");
-  };
-  im.src = src;
-
+  if (!same) {
+    // a different piece: clear the old picture at once so it never lingers
+    lbStage.querySelectorAll(".lb-ghost").forEach((g) => g.remove());
+    lbImg.removeAttribute("src");
+    lbFig.classList.remove("tall");
+    lbFig.classList.add("blank");
+    lbStrip.innerHTML = w.imgs.length > 1 ? w.imgs.map((u, k) => `<button data-k="${k}" aria-label="Image ${k + 1}"><img src="${mini(u)}"${w.bg ? ` style="background:${w.bg}"` : ""} onerror="this.onerror=null;this.src='${u}'" alt="" loading="lazy" decoding="async"></button>`).join("") : "";
+    lbStrip.scrollLeft = 0;
+  }
+  lbStrip.querySelectorAll("button").forEach((b, k) => b.classList.toggle("on", k === sub));
   document.getElementById("lb-title").textContent = w.t;
   document.getElementById("lb-count").textContent = w.imgs.length > 1 ? `${sub + 1} / ${w.imgs.length}` : "";
   const tag = document.getElementById("lb-tag");
@@ -257,11 +287,39 @@ function show(i, j) {
   const link = document.getElementById("lb-link");
   link.hidden = !w.link;
   if (w.link) link.href = w.link;
-  if (!lb.open) lb.showModal();
+  if (!lb.open) { lb.showModal(); dispatchEvent(new Event("viewer-open")); }
+  const on = lbStrip.querySelector(".on");
+  if (on) lbStrip.scrollTo({ left: on.offsetLeft - (lbStrip.clientWidth - on.offsetWidth) / 2, behavior: same && !reduce ? "smooth" : "auto" });
 
   // warm up the neighbours
   const nx = sub + 1 < w.imgs.length ? w.imgs[sub + 1] : images[(cur + 1) % images.length].imgs[0];
   preload(nx);
+
+  // swap only once the next picture is fully decoded
+  const slow = setTimeout(() => mine === token && lbFig.classList.add("loading"), 180);
+  const im = new Image();
+  im.src = src;
+  try { await im.decode(); } catch { /* show whatever the browser can */ }
+  clearTimeout(slow);
+  if (mine !== token || !lb.open) return; // a newer click won
+  loaded.add(src);
+  if (same && lbImg.getAttribute("src")) {
+    const ghost = lbImg.cloneNode();
+    ghost.removeAttribute("id");
+    ghost.className = "lb-ghost";
+    if (!lbFig.classList.contains("tall")) {
+      lbStage.append(ghost);
+      const fade = ghost.animate([{ opacity: 1 }, { opacity: 0 }], { duration: reduce ? 1 : 320, easing: "ease-out", fill: "forwards" });
+      fade.onfinish = () => ghost.remove();
+    }
+  }
+  lbFig.classList.toggle("tall", im.naturalHeight / im.naturalWidth > 1.9);
+  lbStage.scrollTop = 0;
+  lbImg.alt = w.t;
+  lbImg.style.background = w.bg || "";
+  lbImg.src = src;
+  lbFig.classList.remove("loading", "blank");
+  lbImg.animate([{ opacity: 0 }, { opacity: 1 }], { duration: reduce ? 1 : 320, easing: "ease-out" });
 }
 const next = () => (sub + 1 < images[cur].imgs.length ? show(cur, sub + 1) : show(cur + 1, 0));
 const prev = () => (sub > 0 ? show(cur, sub - 1) : show(cur - 1, -1));
@@ -278,7 +336,7 @@ document.getElementById("lb-close").onclick = () => lb.close();
 document.getElementById("lb-prev").onclick = prev;
 document.getElementById("lb-next").onclick = next;
 lb.addEventListener("click", (e) => { if (e.target === lb) lb.close(); });
-lb.addEventListener("close", () => { token++; lbImg.removeAttribute("src"); });
+lb.addEventListener("close", () => { if (lb.open) return; token++; shown = null; lbImg.removeAttribute("src"); });
 addEventListener("keydown", (e) => {
   if (!lb.open) return;
   if (e.key === "ArrowRight") next();
@@ -286,10 +344,9 @@ addEventListener("keydown", (e) => {
 });
 
 /* ---------- thesis boards ---------- */
-// Each tall presentation board is cut into readable panels (assets/thesis),
-// so the lightbox shows one section at a time instead of a thin strip.
-const BOARDS = [6, 7, 6, 6]; // panels per board
-const panels = BOARDS.flatMap((n, b) => Array.from({ length: n }, (_, k) => `assets/thesis/b${b + 1}-${String(k + 1).padStart(2, "0")}.jpg`));
+// The four presentation boards, shown whole. Tall images scroll inside the lightbox.
+const BOARDS = [1, 2, 3, 4];
+const panels = BOARDS.map((b) => `assets/thesis/board-${b}.jpg`);
 const thesisItem = {
   t: "Shehr O Shayari: From Nasir Bagh to Pak Tea House", c: "design", tag: "Thesis", hidden: true,
   link: "https://www.behance.net/gallery/225937369/Shehr-O-Shayari-From-Nasir-Bagh-to-Pak-Tea-House",
@@ -297,15 +354,10 @@ const thesisItem = {
 };
 images.push(thesisItem); // reachable from the lightbox, not shown in the archive
 const tIx = images.length - 1;
-let start = 0;
-document.getElementById("thesis-boards").innerHTML = BOARDS.map((n, b) => {
-  const at = start;
-  start += n;
-  return `<button class="board-card" data-ix="${tIx}" data-sub="${at}" aria-label="Open thesis board ${b + 1}">
-      <img src="${panels[at]}" alt="Shehr O Shayari, board ${b + 1}" loading="lazy">
-      <span class="board-count">Board ${b + 1} · ${n} panels</span>
-    </button>`;
-}).join("");
+document.getElementById("thesis-boards").innerHTML = panels.map((src, b) => `<button class="board-card" data-ix="${tIx}" data-sub="${b}" aria-label="Open thesis board ${b + 1}">
+      <img src="${src}" alt="Shehr O Shayari, board ${b + 1}" loading="lazy">
+      <span class="board-count">Board ${b + 1} of 4</span>
+    </button>`).join("");
 
 /* ---------- films: slideshow ---------- */
 const FILMS = [
@@ -317,7 +369,7 @@ const FILMS = [
   },
   {
     id: "h1ZPGRcj5ks", title: "HONOR X8d, Pakistan launch", short: "HONOR X8d", tag: "Commercial", hue: "c-brick",
-    role: "Writing assistant &amp; designer",
+    role: "Designer",
     p: "The words and the visuals for HONOR’s X8d launch campaign in Pakistan.",
     links: [["Watch on YouTube", "https://www.youtube.com/watch?v=h1ZPGRcj5ks"]],
   },
@@ -541,7 +593,11 @@ const io = new IntersectionObserver((entries) => {
   entries.forEach((e) => {
     if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
   });
-}, { rootMargin: "0px 0px -8% 0px" });
+}, { rootMargin: "0px 0px -18% 0px" });
+// anything too close to the very end of the page to cross that line
+addEventListener("scroll", () => {
+  if (innerHeight + scrollY > document.documentElement.scrollHeight - 40) document.querySelectorAll(".reveal").forEach((el) => el.classList.add("in"));
+}, { passive: true });
 document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
 
 document.getElementById("yr").textContent = new Date().getFullYear();
